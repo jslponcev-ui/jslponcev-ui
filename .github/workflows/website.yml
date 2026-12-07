@@ -1,0 +1,24 @@
+name: Portfolio website
+on:
+  push:
+    paths: ['docs/**', '.github/workflows/website.yml', 'test_website.py']
+  pull_request:
+    paths: ['docs/**', '.github/workflows/website.yml', 'test_website.py']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python test_website.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-preview
+          path: evidence/
