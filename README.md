@@ -15,7 +15,9 @@ I focus on reliable integrations, troubleshooting, business data workflows and r
 - [CRM implementation lab](https://github.com/jslponcev-ui/crm-implementation-lab)
 - [Technical support lab](https://github.com/jslponcev-ui/technical-support-lab)
 
-The labs are AI-assisted practice prototypes with synthetic data; external-platform examples still require hands-on verification.
+The labs are AI-assisted practice projects with synthetic data. [n8n integration](https://github.com/jslponcev-ui/business-automation-lab/actions/runs/47734288355) and [WordPress incident recovery](https://github.com/jslponcev-ui/technical-support-lab/actions/runs/47735225104) ran successfully in disposable environments. The HubSpot adapter uses mocked HTTP tests; no live account is claimed.
+
+[Professional website source](docs/index.html) · Open locally in a browser or enable GitHub Pages. The website is not yet confirmed deployed.
 
 [Portafolio en español](https://github.com/jslponcev-ui/engineering-portfolio/blob/main/README.es.md)
 
